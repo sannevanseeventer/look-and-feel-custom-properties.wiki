@@ -1,3 +1,4 @@
+<h3> Dry </h3>
 In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt voor de meest voorkomende kleuren en terugkomende margin. Deze variabelen zijn in alle gelinkte css bestanden hetzelfde zodat het makkelijk en overzichtelijk is voor alle teamleden. 
 
 <strong>Codevoorbeeld:</strong> 
@@ -14,7 +15,7 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
 
 <br>
 
-<h3> Media queries of container queries</h3>
+<h3> Media query</h3>
 Omdat mijn gemaakte pagina alleen maar tekst bevat was het niet noodzakelijk om een container query te gebruiken. Het enige wat namelijk verandert is het formaat van de navigatie. Ik heb dit met een media query gedaan. 
 
 <strong> Codevoorbeeld: </strong>
