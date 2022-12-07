@@ -9,7 +9,8 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
   --back1: #222;
   --black2: #999;
   --card: #D5EDEE;
-  --margin: -15px;```
+  --margin: -15px;
+```
 
 <br>
 
