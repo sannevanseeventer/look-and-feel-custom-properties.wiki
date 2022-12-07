@@ -25,4 +25,4 @@ Omdat mijn gemaakte pagina alleen maar tekst bevat was het niet noodzakelijk om 
   .navigation {
     width: 5em;
   }
-}```
+}
