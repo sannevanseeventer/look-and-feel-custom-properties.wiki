@@ -1,6 +1,8 @@
 <h3> Dry </h3>
 In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt voor de meest voorkomende kleuren en terugkomende margin. Deze variabelen zijn in alle gelinkte css bestanden hetzelfde zodat het makkelijk en overzichtelijk is voor alle teamleden. 
+
 <br>
+
 <strong>Codevoorbeeld:</strong> 
 
 ```css :root {
