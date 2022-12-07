@@ -19,7 +19,7 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
 <br>
 
 <h3> Media query</h3>
-Omdat mijn gemaakte pagina in de style guide alleen maar tekst bevat was het niet noodzakelijk om een container query te gebruiken. Het enige wat namelijk verandert is het formaat van de navigatie. Ik heb dit met een media query gedaan. In de look and feel corporate identity zal ik gebruik proberen te maken van container queries. 
+Ik heb een media query gebruikt om de navigatie responsive te maken. In de look and feel corporate identity zal ik gebruik maken van container queries. 
 
 <br>
 <br>
