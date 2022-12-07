@@ -25,6 +25,7 @@ Omdat mijn gemaakte pagina alleen maar tekst bevat was het niet noodzakelijk om 
 <br>
 <strong> Codevoorbeeld: </strong>
 <br>
+
 ```css 
 @media only screen and (max-width: 74em) {
 
