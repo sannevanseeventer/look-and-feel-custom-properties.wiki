@@ -1,5 +1,5 @@
 <h3> Dry </h3>
-In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt voor de meest voorkomende kleuren en terugkomende margin. Deze variabelen zijn in alle gelinkte css bestanden hetzelfde zodat het makkelijk en overzichtelijk is voor alle teamleden. 
+In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt voor de meest voorkomende kleuren en terugkomende margin. Overbodige code heb ik verwijderd en ik heb comments toegevoegd. Het css bestand is volgens het principe 'Dry' en nu erg overzichtelijk zonder terugkomende elementen.
 
 <br>
 <br>
@@ -19,7 +19,7 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
 <br>
 
 <h3> Media query</h3>
-Ik heb een media query gebruikt om de navigatie responsive te maken. In de look and feel corporate identity zal ik gebruik proberen te maken van container queries. 
+In de styleguide van Vini Mini is gebruik gemaakt van een media query om de breedte van de navigatie te veranderen. In de volgende sprint zal ik proberen gebruik te maken van container queries, omdat dat waarschijnlijk in de toekomst gebruikelijker zal zijn en de media query wellicht op de achtergrond zal komen te staan.
 
 <br>
 <br>
