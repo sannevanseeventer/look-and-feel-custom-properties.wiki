@@ -7,7 +7,7 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
 <br>
 
 ```css :root {
-  --pinda: #72AFA6;
+  --green: #72AFA6;
   --white: #fff;
   --grey: #f5f5f5;
   --back1: #222;
@@ -19,7 +19,7 @@ In de living styleguide van Vini Mini heb ik verschillende variabelen aangemaakt
 <br>
 
 <h3> Media query</h3>
-Ik heb een media query gebruikt om de navigatie responsive te maken. In de look and feel corporate identity zal ik gebruik maken van container queries. 
+Ik heb een media query gebruikt om de navigatie responsive te maken. In de look and feel corporate identity zal ik gebruik proberen te maken van container queries. 
 
 <br>
 <br>
